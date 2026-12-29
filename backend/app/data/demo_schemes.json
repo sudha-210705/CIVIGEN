@@ -1,0 +1,471 @@
+[
+  {
+    "id": "demo-tg-farmer",
+    "state": "TG",
+    "name": {
+      "en": "DEMO Farmer Support (Telangana)",
+      "te": "డెమో రైతు సహాయం (తెలంగాణ)"
+    },
+    "summary": {
+      "en": "Sample scheme for farmers.",
+      "te": "రైతుల కోసం నమూనా పథకం."
+    },
+    "benefits": [
+      {
+        "en": "DEMO: money for farming costs",
+        "te": "డెమో: వ్యవసాయ ఖర్చులకు డబ్బు"
+      }
+    ],
+    "documents": [
+      {
+        "en": "DEMO: identity proof",
+        "te": "డెమో: గుర్తింపు పత్రం"
+      },
+      {
+        "en": "DEMO: income certificate",
+        "te": "డెమో: ఆదాయ ధృవీకరణ పత్రం"
+      }
+    ],
+    "application_steps": [
+      {
+        "en": "DEMO: fill in the form",
+        "te": "డెమో: దరఖాస్తు ఫారం నింపండి"
+      },
+      {
+        "en": "DEMO: submit it with the documents",
+        "te": "డెమో: పత్రాలతో పాటు సమర్పించండి"
+      }
+    ],
+    "other_conditions": [
+      {
+        "en": "DEMO: other official conditions would appear here",
+        "te": "డెమో: ఇతర అధికారిక షరతులు ఇక్కడ కనిపిస్తాయి"
+      }
+    ],
+    "keywords": [
+      "agriculture",
+      "crop",
+      "land",
+      "రైతులకు",
+      "పంట"
+    ],
+    "rules": [
+      {
+        "field": "state",
+        "op": "in",
+        "value": [
+          "TG"
+        ]
+      },
+      {
+        "field": "occupation",
+        "op": "in",
+        "value": [
+          "farmer"
+        ]
+      },
+      {
+        "field": "age",
+        "op": "min",
+        "value": 18
+      }
+    ],
+    "source": {
+      "title": "Demo data, not an official document",
+      "url": null
+    },
+    "is_demo": true
+  },
+  {
+    "id": "demo-tg-student",
+    "state": "TG",
+    "name": {
+      "en": "DEMO Student Scholarship (Telangana)",
+      "te": "డెమో విద్యార్థి స్కాలర్‌షిప్ (తెలంగాణ)"
+    },
+    "summary": {
+      "en": "Sample scheme for students.",
+      "te": "విద్యార్థుల కోసం నమూనా పథకం."
+    },
+    "benefits": [
+      {
+        "en": "DEMO: money for college fees",
+        "te": "డెమో: కళాశాల ఫీజులకు డబ్బు"
+      }
+    ],
+    "documents": [
+      {
+        "en": "DEMO: identity proof",
+        "te": "డెమో: గుర్తింపు పత్రం"
+      },
+      {
+        "en": "DEMO: income certificate",
+        "te": "డెమో: ఆదాయ ధృవీకరణ పత్రం"
+      }
+    ],
+    "application_steps": [
+      {
+        "en": "DEMO: fill in the form",
+        "te": "డెమో: దరఖాస్తు ఫారం నింపండి"
+      },
+      {
+        "en": "DEMO: submit it with the documents",
+        "te": "డెమో: పత్రాలతో పాటు సమర్పించండి"
+      }
+    ],
+    "other_conditions": [
+      {
+        "en": "DEMO: other official conditions would appear here",
+        "te": "డెమో: ఇతర అధికారిక షరతులు ఇక్కడ కనిపిస్తాయి"
+      }
+    ],
+    "keywords": [
+      "education",
+      "study",
+      "school",
+      "విద్యార్థులకు",
+      "చదువు"
+    ],
+    "rules": [
+      {
+        "field": "state",
+        "op": "in",
+        "value": [
+          "TG"
+        ]
+      },
+      {
+        "field": "occupation",
+        "op": "in",
+        "value": [
+          "student"
+        ]
+      },
+      {
+        "field": "age",
+        "op": "max",
+        "value": 25
+      },
+      {
+        "field": "annual_income",
+        "op": "max",
+        "value": 200000
+      }
+    ],
+    "source": {
+      "title": "Demo data, not an official document",
+      "url": null
+    },
+    "is_demo": true
+  },
+  {
+    "id": "demo-tg-pension",
+    "state": "TG",
+    "name": {
+      "en": "DEMO Senior Pension (Telangana)",
+      "te": "డెమో వృద్ధుల పెన్షన్ (తెలంగాణ)"
+    },
+    "summary": {
+      "en": "Sample scheme for older people.",
+      "te": "వృద్ధుల కోసం నమూనా పథకం."
+    },
+    "benefits": [
+      {
+        "en": "DEMO: monthly pension",
+        "te": "డెమో: నెలవారీ పెన్షన్"
+      }
+    ],
+    "documents": [
+      {
+        "en": "DEMO: identity proof",
+        "te": "డెమో: గుర్తింపు పత్రం"
+      },
+      {
+        "en": "DEMO: income certificate",
+        "te": "డెమో: ఆదాయ ధృవీకరణ పత్రం"
+      }
+    ],
+    "application_steps": [
+      {
+        "en": "DEMO: fill in the form",
+        "te": "డెమో: దరఖాస్తు ఫారం నింపండి"
+      },
+      {
+        "en": "DEMO: submit it with the documents",
+        "te": "డెమో: పత్రాలతో పాటు సమర్పించండి"
+      }
+    ],
+    "other_conditions": [
+      {
+        "en": "DEMO: other official conditions would appear here",
+        "te": "డెమో: ఇతర అధికారిక షరతులు ఇక్కడ కనిపిస్తాయి"
+      }
+    ],
+    "keywords": [
+      "old",
+      "age",
+      "elderly",
+      "retired",
+      "వృద్ధులకు",
+      "పింఛను"
+    ],
+    "rules": [
+      {
+        "field": "state",
+        "op": "in",
+        "value": [
+          "TG"
+        ]
+      },
+      {
+        "field": "age",
+        "op": "min",
+        "value": 60
+      },
+      {
+        "field": "annual_income",
+        "op": "max",
+        "value": 150000
+      }
+    ],
+    "source": {
+      "title": "Demo data, not an official document",
+      "url": null
+    },
+    "is_demo": true
+  },
+  {
+    "id": "demo-ap-farmer",
+    "state": "AP",
+    "name": {
+      "en": "DEMO Farmer Support (Andhra Pradesh)",
+      "te": "డెమో రైతు సహాయం (ఆంధ్రప్రదేశ్)"
+    },
+    "summary": {
+      "en": "Sample scheme for farmers.",
+      "te": "రైతుల కోసం నమూనా పథకం."
+    },
+    "benefits": [
+      {
+        "en": "DEMO: money for farming costs",
+        "te": "డెమో: వ్యవసాయ ఖర్చులకు డబ్బు"
+      }
+    ],
+    "documents": [
+      {
+        "en": "DEMO: identity proof",
+        "te": "డెమో: గుర్తింపు పత్రం"
+      },
+      {
+        "en": "DEMO: income certificate",
+        "te": "డెమో: ఆదాయ ధృవీకరణ పత్రం"
+      }
+    ],
+    "application_steps": [
+      {
+        "en": "DEMO: fill in the form",
+        "te": "డెమో: దరఖాస్తు ఫారం నింపండి"
+      },
+      {
+        "en": "DEMO: submit it with the documents",
+        "te": "డెమో: పత్రాలతో పాటు సమర్పించండి"
+      }
+    ],
+    "other_conditions": [
+      {
+        "en": "DEMO: other official conditions would appear here",
+        "te": "డెమో: ఇతర అధికారిక షరతులు ఇక్కడ కనిపిస్తాయి"
+      }
+    ],
+    "keywords": [
+      "agriculture",
+      "crop",
+      "land",
+      "రైతులకు",
+      "పంట"
+    ],
+    "rules": [
+      {
+        "field": "state",
+        "op": "in",
+        "value": [
+          "AP"
+        ]
+      },
+      {
+        "field": "occupation",
+        "op": "in",
+        "value": [
+          "farmer"
+        ]
+      },
+      {
+        "field": "age",
+        "op": "min",
+        "value": 21
+      },
+      {
+        "field": "annual_income",
+        "op": "max",
+        "value": 300000
+      }
+    ],
+    "source": {
+      "title": "Demo data, not an official document",
+      "url": null
+    },
+    "is_demo": true
+  },
+  {
+    "id": "demo-ap-student",
+    "state": "AP",
+    "name": {
+      "en": "DEMO Student Scholarship (Andhra Pradesh)",
+      "te": "డెమో విద్యార్థి స్కాలర్‌షిప్ (ఆంధ్రప్రదేశ్)"
+    },
+    "summary": {
+      "en": "Sample scheme for students.",
+      "te": "విద్యార్థుల కోసం నమూనా పథకం."
+    },
+    "benefits": [
+      {
+        "en": "DEMO: money for college fees",
+        "te": "డెమో: కళాశాల ఫీజులకు డబ్బు"
+      }
+    ],
+    "documents": [
+      {
+        "en": "DEMO: identity proof",
+        "te": "డెమో: గుర్తింపు పత్రం"
+      },
+      {
+        "en": "DEMO: income certificate",
+        "te": "డెమో: ఆదాయ ధృవీకరణ పత్రం"
+      }
+    ],
+    "application_steps": [
+      {
+        "en": "DEMO: fill in the form",
+        "te": "డెమో: దరఖాస్తు ఫారం నింపండి"
+      },
+      {
+        "en": "DEMO: submit it with the documents",
+        "te": "డెమో: పత్రాలతో పాటు సమర్పించండి"
+      }
+    ],
+    "other_conditions": [
+      {
+        "en": "DEMO: other official conditions would appear here",
+        "te": "డెమో: ఇతర అధికారిక షరతులు ఇక్కడ కనిపిస్తాయి"
+      }
+    ],
+    "keywords": [
+      "education",
+      "study",
+      "school",
+      "విద్యార్థులకు",
+      "చదువు"
+    ],
+    "rules": [
+      {
+        "field": "state",
+        "op": "in",
+        "value": [
+          "AP"
+        ]
+      },
+      {
+        "field": "occupation",
+        "op": "in",
+        "value": [
+          "student"
+        ]
+      },
+      {
+        "field": "annual_income",
+        "op": "max",
+        "value": 250000
+      }
+    ],
+    "source": {
+      "title": "Demo data, not an official document",
+      "url": null
+    },
+    "is_demo": true
+  },
+  {
+    "id": "demo-ap-weaver",
+    "state": "AP",
+    "name": {
+      "en": "DEMO Weaver Support (Andhra Pradesh)",
+      "te": "డెమో చేనేత సహాయం (ఆంధ్రప్రదేశ్)"
+    },
+    "summary": {
+      "en": "Sample scheme for handloom weavers.",
+      "te": "చేనేత కార్మికుల కోసం నమూనా పథకం."
+    },
+    "benefits": [
+      {
+        "en": "DEMO: money for loom equipment",
+        "te": "డెమో: మగ్గం పరికరాలకు డబ్బు"
+      }
+    ],
+    "documents": [
+      {
+        "en": "DEMO: identity proof",
+        "te": "డెమో: గుర్తింపు పత్రం"
+      },
+      {
+        "en": "DEMO: income certificate",
+        "te": "డెమో: ఆదాయ ధృవీకరణ పత్రం"
+      }
+    ],
+    "application_steps": [
+      {
+        "en": "DEMO: fill in the form",
+        "te": "డెమో: దరఖాస్తు ఫారం నింపండి"
+      },
+      {
+        "en": "DEMO: submit it with the documents",
+        "te": "డెమో: పత్రాలతో పాటు సమర్పించండి"
+      }
+    ],
+    "other_conditions": [
+      {
+        "en": "DEMO: other official conditions would appear here",
+        "te": "డెమో: ఇతర అధికారిక షరతులు ఇక్కడ కనిపిస్తాయి"
+      }
+    ],
+    "keywords": [
+      "handloom",
+      "weaving",
+      "నేత"
+    ],
+    "rules": [
+      {
+        "field": "state",
+        "op": "in",
+        "value": [
+          "AP"
+        ]
+      },
+      {
+        "field": "occupation",
+        "op": "in",
+        "value": [
+          "weaver"
+        ]
+      },
+      {
+        "field": "age",
+        "op": "min",
+        "value": 18
+      }
+    ],
+    "source": {
+      "title": "Demo data, not an official document",
+      "url": null
+    },
+    "is_demo": true
+  }
+]

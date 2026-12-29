@@ -1,0 +1,19 @@
+[
+  {"scheme": "demo-tg-farmer", "profile": {"state": "TG", "occupation": "farmer", "age": 18}, "expected": "eligible"},
+  {"scheme": "demo-tg-farmer", "profile": {"state": "TG", "occupation": "farmer", "age": 17}, "expected": "not_eligible"},
+  {"scheme": "demo-tg-farmer", "profile": {"state": "TG", "occupation": "farmer"}, "expected": "need_more_info"},
+  {"scheme": "demo-tg-farmer", "profile": {"state": "AP"}, "expected": "not_eligible"},
+  {"scheme": "demo-tg-student", "profile": {"state": "TG", "occupation": "student", "age": 25, "annual_income": 200000}, "expected": "eligible"},
+  {"scheme": "demo-tg-student", "profile": {"state": "TG", "occupation": "student", "age": 26, "annual_income": 200000}, "expected": "not_eligible"},
+  {"scheme": "demo-tg-student", "profile": {"state": "TG", "occupation": "student", "age": 20, "annual_income": 200001}, "expected": "not_eligible"},
+  {"scheme": "demo-tg-student", "profile": {"state": "TG", "occupation": "student", "age": 20}, "expected": "need_more_info"},
+  {"scheme": "demo-tg-pension", "profile": {"state": "TG", "age": 60, "annual_income": 0}, "expected": "eligible"},
+  {"scheme": "demo-tg-pension", "profile": {"state": "TG", "age": 59, "annual_income": 0}, "expected": "not_eligible"},
+  {"scheme": "demo-tg-pension", "profile": {"age": 75}, "expected": "need_more_info"},
+  {"scheme": "demo-ap-farmer", "profile": {"state": "AP", "occupation": "farmer", "age": 21, "annual_income": 300000}, "expected": "eligible"},
+  {"scheme": "demo-ap-farmer", "profile": {"state": "AP", "occupation": "farmer", "age": 20, "annual_income": 1000}, "expected": "not_eligible"},
+  {"scheme": "demo-ap-student", "profile": {"state": "AP", "occupation": "student", "annual_income": 250000}, "expected": "eligible"},
+  {"scheme": "demo-ap-student", "profile": {"state": "AP", "occupation": "salaried"}, "expected": "not_eligible"},
+  {"scheme": "demo-ap-weaver", "profile": {"state": "AP", "occupation": "weaver", "age": 50}, "expected": "eligible"},
+  {"scheme": "demo-ap-weaver", "profile": {}, "expected": "need_more_info"}
+]
